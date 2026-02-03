@@ -40,5 +40,5 @@ submitButton.addEventListener('click', () => {
     console.log(veidsValue);
     const result = weightValue * rates[toValue][veidsValue] + remoteSurcharge[toValue];
     console.log(result);
-    outputContainer.append(result);
+    outputContainer.append("Piegāde uz ",toValue,"(" ,veidsValue , ") " ," :", result);
 });
